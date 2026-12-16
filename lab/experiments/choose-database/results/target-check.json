@@ -1,0 +1,122 @@
+[
+ {
+  "clients": 2,
+  "tps": 119.432763,
+  "p50": 41.535,
+  "p95": 142.049,
+  "n": 4778,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4778\nnumber of failed transactions: 0 (0.000%)\nlatency average = 54.802 ms\nlatency stddev = 41.278 ms\nrate limit schedule lag: avg 40.495 (max 278.310) ms\ninitial connection time = 2.971 ms\ntps = 119.432763 (without initial connection time)\n",
+  "rep": 0,
+  "read_per_feed": 791.0590205106739,
+  "hit_per_feed": 9900.20468815404,
+  "read_ms_per_feed": 2.7414587693594554
+ },
+ {
+  "clients": 4,
+  "tps": 119.538128,
+  "p50": 28.97,
+  "p95": 107.976,
+  "n": 4783,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4783\nnumber of failed transactions: 0 (0.000%)\nlatency average = 40.515 ms\nlatency stddev = 32.125 ms\nrate limit schedule lag: avg 20.358 (max 223.121) ms\ninitial connection time = 5.245 ms\ntps = 119.538128 (without initial connection time)\n",
+  "rep": 0,
+  "read_per_feed": 791.398076521012,
+  "hit_per_feed": 9900.212628057705,
+  "read_ms_per_feed": 5.824309011080896
+ },
+ {
+  "clients": 8,
+  "tps": 118.872497,
+  "p50": 30.356,
+  "p95": 106.758,
+  "n": 4757,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4757\nnumber of failed transactions: 0 (0.000%)\nlatency average = 41.200 ms\nlatency stddev = 33.521 ms\nrate limit schedule lag: avg 13.781 (max 263.700) ms\ninitial connection time = 7.534 ms\ntps = 118.872497 (without initial connection time)\n",
+  "rep": 0,
+  "read_per_feed": 794.5499264242169,
+  "hit_per_feed": 9896.136220306917,
+  "read_ms_per_feed": 10.465156611309649
+ },
+ {
+  "clients": 16,
+  "tps": 120.327389,
+  "p50": 49.734,
+  "p95": 170.758,
+  "n": 4827,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4827\nnumber of failed transactions: 0 (0.000%)\nlatency average = 66.519 ms\nlatency stddev = 62.423 ms\nrate limit schedule lag: avg 14.404 (max 531.789) ms\ninitial connection time = 20.106 ms\ntps = 120.327389 (without initial connection time)\n",
+  "rep": 0,
+  "read_per_feed": 793.2649678889579,
+  "hit_per_feed": 9900.320696084524,
+  "read_ms_per_feed": 28.789545680546944
+ },
+ {
+  "clients": 64,
+  "tps": 98.325201,
+  "p50": 3929.692,
+  "p95": 6813.36,
+  "n": 4001,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4001\nnumber of failed transactions: 0 (0.000%)\nlatency average = 3973.418 ms\nlatency stddev = 1698.239 ms\nrate limit schedule lag: avg 3333.241 (max 7083.541) ms\ninitial connection time = 84.726 ms\ntps = 98.325201 (without initial connection time)\n",
+  "rep": 0,
+  "read_per_feed": 796.1692076980755,
+  "hit_per_feed": 9906.782804298926,
+  "read_ms_per_feed": 403.30021319670107
+ },
+ {
+  "clients": 2,
+  "tps": 119.808323,
+  "p50": 44.054,
+  "p95": 510.498,
+  "n": 4793,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4793\nnumber of failed transactions: 0 (0.000%)\nlatency average = 114.479 ms\nlatency stddev = 165.197 ms\nrate limit schedule lag: avg 100.108 (max 766.270) ms\ninitial connection time = 2.044 ms\ntps = 119.808323 (without initial connection time)\n",
+  "rep": 1,
+  "read_per_feed": 796.9912372209473,
+  "hit_per_feed": 9896.722929271855,
+  "read_ms_per_feed": 2.855058418527003
+ },
+ {
+  "clients": 4,
+  "tps": 120.046993,
+  "p50": 28.696,
+  "p95": 103.882,
+  "n": 4802,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4802\nnumber of failed transactions: 0 (0.000%)\nlatency average = 39.646 ms\nlatency stddev = 32.130 ms\nrate limit schedule lag: avg 19.283 (max 262.409) ms\ninitial connection time = 6.884 ms\ntps = 120.046993 (without initial connection time)\n",
+  "rep": 1,
+  "read_per_feed": 795.5893377759267,
+  "hit_per_feed": 9896.14035818409,
+  "read_ms_per_feed": 5.830487921699395
+ },
+ {
+  "clients": 8,
+  "tps": 121.07356,
+  "p50": 32.955,
+  "p95": 113.377,
+  "n": 4848,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4848\nnumber of failed transactions: 0 (0.000%)\nlatency average = 44.312 ms\nlatency stddev = 37.251 ms\nrate limit schedule lag: avg 15.809 (max 337.535) ms\ninitial connection time = 10.448 ms\ntps = 121.073560 (without initial connection time)\n",
+  "rep": 1,
+  "read_per_feed": 795.8500412541254,
+  "hit_per_feed": 9897.024339933994,
+  "read_ms_per_feed": 11.046987211221072
+ },
+ {
+  "clients": 16,
+  "tps": 117.871031,
+  "p50": 46.6,
+  "p95": 198.043,
+  "n": 4721,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4721\nnumber of failed transactions: 0 (0.000%)\nlatency average = 67.532 ms\nlatency stddev = 65.265 ms\nrate limit schedule lag: avg 15.793 (max 479.040) ms\ninitial connection time = 17.183 ms\ntps = 117.871031 (without initial connection time)\n",
+  "rep": 1,
+  "read_per_feed": 794.0048718491845,
+  "hit_per_feed": 9904.312010167338,
+  "read_ms_per_feed": 28.14636538868892
+ },
+ {
+  "clients": 64,
+  "tps": 95.361571,
+  "p50": 5283.846,
+  "p95": 8746.261,
+  "n": 3867,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 3867\nnumber of failed transactions: 0 (0.000%)\nlatency average = 5217.824 ms\nlatency stddev = 2242.543 ms\nrate limit schedule lag: avg 4557.020 (max 9841.350) ms\ninitial connection time = 104.239 ms\ntps = 95.361571 (without initial connection time)\n",
+  "rep": 1,
+  "read_per_feed": 795.2598913886734,
+  "hit_per_feed": 9910.570468063099,
+  "read_ms_per_feed": 408.3297651926557
+ }
+]

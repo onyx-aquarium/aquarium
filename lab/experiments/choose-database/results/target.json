@@ -1,0 +1,156 @@
+[
+ {
+  "clients": 8,
+  "tps": 119.119994,
+  "p50": 32.788,
+  "p95": 119.579,
+  "n": 4766,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4766\nnumber of failed transactions: 0 (0.000%)\nlatency average = 44.755 ms\nlatency stddev = 37.233 ms\nrate limit schedule lag: avg 16.348 (max 371.630) ms\ninitial connection time = 8.914 ms\ntps = 119.119994 (without initial connection time)\n",
+  "label": "индекс, простой запрос",
+  "mode": "120/с",
+  "rep": 0
+ },
+ {
+  "clients": 8,
+  "tps": 147.954615,
+  "p50": 52.488,
+  "p95": 73.424,
+  "n": 1782,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 12 s\nnumber of transactions actually processed: 1782\nnumber of failed transactions: 0 (0.000%)\nlatency average = 54.071 ms\ninitial connection time = 12.748 ms\ntps = 147.954615 (without initial connection time)\n",
+  "label": "индекс, простой запрос",
+  "mode": "предел",
+  "rep": 0
+ },
+ {
+  "clients": 8,
+  "tps": 121.335116,
+  "p50": 32.283,
+  "p95": 115.522,
+  "n": 4856,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4856\nnumber of failed transactions: 0 (0.000%)\nlatency average = 43.695 ms\nlatency stddev = 35.608 ms\nrate limit schedule lag: avg 15.391 (max 273.158) ms\ninitial connection time = 14.976 ms\ntps = 121.335116 (without initial connection time)\n",
+  "label": "индекс, простой запрос",
+  "mode": "120/с",
+  "rep": 1
+ },
+ {
+  "clients": 8,
+  "tps": 145.298901,
+  "p50": 53.532,
+  "p95": 73.844,
+  "n": 1753,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 12 s\nnumber of transactions actually processed: 1753\nnumber of failed transactions: 0 (0.000%)\nlatency average = 55.059 ms\ninitial connection time = 7.021 ms\ntps = 145.298901 (without initial connection time)\n",
+  "label": "индекс, простой запрос",
+  "mode": "предел",
+  "rep": 1
+ },
+ {
+  "clients": 8,
+  "tps": 117.007284,
+  "p50": 30.708,
+  "p95": 100.044,
+  "n": 4682,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4682\nnumber of failed transactions: 0 (0.000%)\nlatency average = 39.750 ms\nlatency stddev = 29.671 ms\nrate limit schedule lag: avg 12.418 (max 235.586) ms\ninitial connection time = 12.106 ms\ntps = 117.007284 (without initial connection time)\n",
+  "label": "индекс, простой запрос",
+  "mode": "120/с",
+  "rep": 2
+ },
+ {
+  "clients": 8,
+  "tps": 142.610329,
+  "p50": 54.831,
+  "p95": 75.384,
+  "n": 1716,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 12 s\nnumber of transactions actually processed: 1716\nnumber of failed transactions: 0 (0.000%)\nlatency average = 56.097 ms\ninitial connection time = 17.432 ms\ntps = 142.610329 (without initial connection time)\n",
+  "label": "индекс, простой запрос",
+  "mode": "предел",
+  "rep": 2
+ },
+ {
+  "clients": 8,
+  "tps": 119.96386,
+  "p50": 1.696,
+  "p95": 2.809,
+  "n": 4796,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4796\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.847 ms\nlatency stddev = 0.605 ms\nrate limit schedule lag: avg 0.172 (max 7.239) ms\ninitial connection time = 19.569 ms\ntps = 119.963860 (without initial connection time)\n",
+  "label": "индекс, исправленный запрос",
+  "mode": "120/с",
+  "rep": 0
+ },
+ {
+  "clients": 8,
+  "tps": 1919.525419,
+  "p50": 3.908,
+  "p95": 7.884,
+  "n": 23010,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 12 s\nnumber of transactions actually processed: 23010\nnumber of failed transactions: 0 (0.000%)\nlatency average = 4.168 ms\ninitial connection time = 16.602 ms\ntps = 1919.525419 (without initial connection time)\n",
+  "label": "индекс, исправленный запрос",
+  "mode": "предел",
+  "rep": 0
+ },
+ {
+  "clients": 8,
+  "tps": 121.778639,
+  "p50": 1.675,
+  "p95": 2.705,
+  "n": 4870,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4870\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.800 ms\nlatency stddev = 0.477 ms\nrate limit schedule lag: avg 0.160 (max 2.968) ms\ninitial connection time = 9.463 ms\ntps = 121.778639 (without initial connection time)\n",
+  "label": "индекс, исправленный запрос",
+  "mode": "120/с",
+  "rep": 1
+ },
+ {
+  "clients": 8,
+  "tps": 1895.445409,
+  "p50": 3.983,
+  "p95": 7.668,
+  "n": 22757,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 12 s\nnumber of transactions actually processed: 22757\nnumber of failed transactions: 0 (0.000%)\nlatency average = 4.221 ms\ninitial connection time = 7.624 ms\ntps = 1895.445409 (without initial connection time)\n",
+  "label": "индекс, исправленный запрос",
+  "mode": "предел",
+  "rep": 1
+ },
+ {
+  "clients": 8,
+  "tps": 118.958775,
+  "p50": 1.687,
+  "p95": 2.758,
+  "n": 4756,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 4756\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.819 ms\nlatency stddev = 0.488 ms\nrate limit schedule lag: avg 0.168 (max 5.899) ms\ninitial connection time = 18.332 ms\ntps = 118.958775 (without initial connection time)\n",
+  "label": "индекс, исправленный запрос",
+  "mode": "120/с",
+  "rep": 2
+ },
+ {
+  "clients": 8,
+  "tps": 1923.173263,
+  "p50": 3.843,
+  "p95": 8.048,
+  "n": 23072,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 12 s\nnumber of transactions actually processed: 23072\nnumber of failed transactions: 0 (0.000%)\nlatency average = 4.160 ms\ninitial connection time = 8.035 ms\ntps = 1923.173263 (without initial connection time)\n",
+  "label": "индекс, исправленный запрос",
+  "mode": "предел",
+  "rep": 2
+ },
+ {
+  "clients": 8,
+  "tps": 3.768323,
+  "p50": 20874.764,
+  "p95": 38558.257,
+  "n": 155,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 40 s\nnumber of transactions actually processed: 155\nnumber of failed transactions: 0 (0.000%)\nlatency average = 20695.006 ms\nlatency stddev = 11359.711 ms\nrate limit schedule lag: avg 18600.020 (max 39077.675) ms\ninitial connection time = 7.444 ms\ntps = 3.768323 (without initial connection time)\n",
+  "label": "без индекса",
+  "mode": "120/с",
+  "rep": 0
+ },
+ {
+  "clients": 8,
+  "tps": 3.741075,
+  "p50": 1533.643,
+  "p95": 3932.944,
+  "n": 49,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed-simple.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 8\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 12 s\nnumber of transactions actually processed: 49\nnumber of failed transactions: 0 (0.000%)\nlatency average = 2138.423 ms\ninitial connection time = 8.147 ms\ntps = 3.741075 (without initial connection time)\n",
+  "label": "без индекса",
+  "mode": "предел",
+  "rep": 0
+ }
+]

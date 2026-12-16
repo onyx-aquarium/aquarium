@@ -1,0 +1,16 @@
+.env
+certs/
+**/target/
+**/node_modules/
+**/.angular/
+**/dist/
+*.pem
+*.crt
+*.key
+*.p12
+.idea/
+*.log
+__pycache__/
+# Черновики: снимки экрана и опыты, которые ещё не вышли
+history/
+lab/experiments/split-feed/

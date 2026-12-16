@@ -1,0 +1,140 @@
+@if (starting()) {
+  <div class="startup" role="status"><span class="spinner"></span>Загружаем…</div>
+} @else if (user(); as username) {
+  <main class="feed">
+    <aq-navigation
+      [user]="username"
+      [busy]="busy()"
+      [source]="source()"
+      (show)="show($event)"
+      (compose)="compose()"
+      (refresh)="refresh()"
+      (logout)="logout()"
+    />
+    @if (current(); as post) {
+      <article (wheel)="wheel($event)" [style.--ratio]="ratio()">
+        <header class="author">
+          <aq-avatar [name]="post.author" />
+          <b>{{ post.author }}</b>
+          <time [attr.datetime]="post.createdAt">{{ time(post.createdAt) }}</time>
+          @if (post.author === username) {
+            <button
+              class="icon"
+              aria-label="Действия с публикацией"
+              [disabled]="busy()"
+              (click)="deleting.set(true)"
+            >
+              <svg lucideEllipsis></svg>
+            </button>
+          } @else {
+            <button
+              class="follow"
+              [class.on]="follows().includes(post.author)"
+              [disabled]="busy()"
+              (click)="follow(post.author)"
+            >
+              {{ follows().includes(post.author) ? "Вы подписаны" : "Подписаться" }}
+            </button>
+          }
+        </header>
+        <div class="frame" (touchstart)="touch($event)" (touchend)="swipe($event)">
+          @if (failedImage()) {
+            <button class="retry" (click)="refresh()">
+              <svg lucideRefreshCw></svg>Загрузить фото снова
+            </button>
+          } @else {
+            @for (item of [post]; track item.id) {
+              <img
+                #image
+                (load)="ratio.set(image.naturalWidth / image.naturalHeight)"
+                [src]="'/api/media/' + item.photo"
+                class="photo"
+                [alt]="item.caption"
+                (error)="failedImage.set(true)"
+                draggable="false"
+              />
+            }
+          }
+        </div>
+        <footer>
+          <div class="copy" (wheel)="scrollCaption($event)">
+            <p>{{ post.caption }}</p>
+            @if (post.source || post.license) {
+              <small>{{
+                [post.source, post.license].join(post.source && post.license ? " · " : "")
+              }}</small>
+            }
+          </div>
+          <div class="topics">
+            @for (tag of post.topics; track tag) {
+              <span>#{{ tag }}</span>
+            }
+          </div>
+        </footer>
+        <nav class="step" aria-label="Переключение публикаций">
+          <button class="icon" aria-label="Предыдущий пост" [disabled]="!index()" (click)="step(-1)">
+            <svg lucideChevronUp></svg>
+          </button>
+          <button
+            class="icon"
+            aria-label="Следующий пост"
+            [disabled]="index() + 1 === posts().length && !next()"
+            (click)="step(1)"
+          >
+            <svg lucideChevronDown></svg>
+          </button>
+        </nav>
+      </article>
+      @if (deleting()) {
+        <aq-dialog heading="Удалить публикацию?" (closed)="deleting.set(false)">
+          <div class="confirm">
+            <p>Фото и подпись исчезнут из ленты. Восстановить их не получится.</p>
+            <button class="danger" (click)="deleting.set(false); remove(post)">
+              <svg lucideTrash2></svg>Удалить
+            </button>
+            <button class="secondary" (click)="deleting.set(false)">Отмена</button>
+          </div>
+        </aq-dialog>
+      }
+    } @else if (!busy() && !error() && source() === "following") {
+      <section class="empty">
+        <svg lucideUsersRound></svg>
+        <h1>{{ follows().length ? "Авторы пока молчат" : "Вы ни на кого не подписаны" }}</h1>
+        <p>Новых авторов можно найти во вкладке «Все»</p>
+        <button class="primary" (click)="show('all')">Смотреть все</button>
+      </section>
+    } @else if (!busy() && !error()) {
+      <section class="empty">
+        <svg lucideImages></svg>
+        <h1>Пока нет публикаций</h1>
+        <p>Поделитесь первой фотографией</p>
+        <button class="primary" (click)="compose()"><svg lucidePlus></svg>Добавить фото</button>
+      </section>
+    }
+    @if (!composing() && (busy() || error())) {
+      <aside role="status">
+        @if (error()) {
+          <aq-alert>{{ error() }}</aq-alert><button (click)="refresh()">Обновить</button>
+        } @else {
+          <span class="spinner"></span>Загружаем…
+        }
+      </aside>
+    }
+  </main>
+  @if (composing()) {
+    <aq-composer
+      [user]="username"
+      [busy]="busy()"
+      [error]="error()"
+      [preview]="preview()"
+      [topics]="topics()"
+      [selected]="selected()"
+      (choose)="choose($event)"
+      (toggle)="toggle($event)"
+      (submitted)="publish($event)"
+      (cancel)="close()"
+    />
+  }
+} @else {
+  <aq-login [busy]="busy()" [error]="error()" (submitted)="login($event)" />
+}

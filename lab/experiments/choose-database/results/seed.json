@@ -1,0 +1,10 @@
+{
+ "counts": {
+  "accounts": 100000,
+  "posts": 10000000,
+  "follows": 10000000
+ },
+ "size": "1880 MB",
+ "seconds": 113.42947483062744,
+ "version": "PostgreSQL 17.10 (Debian 17.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+}

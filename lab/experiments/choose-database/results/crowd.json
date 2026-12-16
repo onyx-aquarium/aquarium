@@ -1,0 +1,422 @@
+[
+ {
+  "clients": 1,
+  "tps": 968.049241,
+  "p50": 0.995,
+  "p95": 1.298,
+  "n": 14519,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 1\nnumber of threads: 1\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 14519\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.033 ms\ninitial connection time = 1.946 ms\ntps = 968.049241 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 0
+ },
+ {
+  "clients": 1,
+  "tps": 965.404838,
+  "p50": 0.996,
+  "p95": 1.304,
+  "n": 14480,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 1\nnumber of threads: 1\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 14480\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.036 ms\ninitial connection time = 1.720 ms\ntps = 965.404838 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 0
+ },
+ {
+  "clients": 2,
+  "tps": 1988.231308,
+  "p50": 0.962,
+  "p95": 1.245,
+  "n": 29818,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 29818\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.006 ms\ninitial connection time = 2.988 ms\ntps = 1988.231308 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 0
+ },
+ {
+  "clients": 2,
+  "tps": 1826.376615,
+  "p50": 1.064,
+  "p95": 1.324,
+  "n": 27394,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 27394\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.095 ms\ninitial connection time = 1.863 ms\ntps = 1826.376615 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 0
+ },
+ {
+  "clients": 4,
+  "tps": 2017.786463,
+  "p50": 1.903,
+  "p95": 2.971,
+  "n": 30271,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 30271\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.982 ms\ninitial connection time = 3.588 ms\ntps = 2017.786463 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 0
+ },
+ {
+  "clients": 4,
+  "tps": 3413.442373,
+  "p50": 1.127,
+  "p95": 1.407,
+  "n": 51196,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 51196\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.172 ms\ninitial connection time = 3.005 ms\ntps = 3413.442373 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 0
+ },
+ {
+  "clients": 16,
+  "tps": 1735.430842,
+  "p50": 7.013,
+  "p95": 23.6,
+  "n": 26069,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 26069\nnumber of failed transactions: 0 (0.000%)\nlatency average = 9.220 ms\ninitial connection time = 15.998 ms\ntps = 1735.430842 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 0
+ },
+ {
+  "clients": 16,
+  "tps": 3348.7028,
+  "p50": 3.313,
+  "p95": 13.536,
+  "n": 50241,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 50241\nnumber of failed transactions: 0 (0.000%)\nlatency average = 4.778 ms\ninitial connection time = 13.697 ms\ntps = 3348.702800 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 0
+ },
+ {
+  "clients": 64,
+  "tps": 1823.594846,
+  "p50": 30.629,
+  "p95": 78.355,
+  "n": 27489,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 27489\nnumber of failed transactions: 0 (0.000%)\nlatency average = 35.096 ms\ninitial connection time = 72.704 ms\ntps = 1823.594846 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 0
+ },
+ {
+  "clients": 64,
+  "tps": 3213.400467,
+  "p50": 15.313,
+  "p95": 50.288,
+  "n": 48019,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 48019\nnumber of failed transactions: 0 (0.000%)\nlatency average = 19.917 ms\ninitial connection time = 144.414 ms\ntps = 3213.400467 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 0
+ },
+ {
+  "clients": 128,
+  "tps": 1618.256065,
+  "p50": 65.867,
+  "p95": 189.559,
+  "n": 24535,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 128\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 24535\nnumber of failed transactions: 0 (0.000%)\nlatency average = 79.097 ms\ninitial connection time = 157.544 ms\ntps = 1618.256065 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 0
+ },
+ {
+  "clients": 128,
+  "tps": 2801.541079,
+  "p50": 34.088,
+  "p95": 113.04,
+  "n": 41697,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 128\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 41697\nnumber of failed transactions: 0 (0.000%)\nlatency average = 45.689 ms\ninitial connection time = 267.437 ms\ntps = 2801.541079 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 0
+ },
+ {
+  "clients": 256,
+  "tps": 1543.193214,
+  "p50": 133.916,
+  "p95": 380.408,
+  "n": 23725,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 256\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 23725\nnumber of failed transactions: 0 (0.000%)\nlatency average = 165.890 ms\ninitial connection time = 334.537 ms\ntps = 1543.193214 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 0
+ },
+ {
+  "clients": 256,
+  "tps": 3077.980942,
+  "p50": 69.311,
+  "p95": 197.449,
+  "n": 46339,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 256\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 46339\nnumber of failed transactions: 0 (0.000%)\nlatency average = 83.171 ms\ninitial connection time = 312.236 ms\ntps = 3077.980942 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 0
+ },
+ {
+  "clients": 1,
+  "tps": 1045.350902,
+  "p50": 0.917,
+  "p95": 1.175,
+  "n": 15638,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 1\nnumber of threads: 1\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 15638\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.957 ms\ninitial connection time = 40.731 ms\ntps = 1045.350902 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 1
+ },
+ {
+  "clients": 1,
+  "tps": 1089.882831,
+  "p50": 0.883,
+  "p95": 1.133,
+  "n": 16347,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 1\nnumber of threads: 1\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 16347\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.918 ms\ninitial connection time = 1.636 ms\ntps = 1089.882831 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 1
+ },
+ {
+  "clients": 2,
+  "tps": 2189.026517,
+  "p50": 0.876,
+  "p95": 1.104,
+  "n": 32831,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 32831\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.914 ms\ninitial connection time = 2.785 ms\ntps = 2189.026517 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 1
+ },
+ {
+  "clients": 2,
+  "tps": 2037.292221,
+  "p50": 0.948,
+  "p95": 1.199,
+  "n": 30558,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 30558\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.982 ms\ninitial connection time = 1.919 ms\ntps = 2037.292221 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 1
+ },
+ {
+  "clients": 4,
+  "tps": 2229.966969,
+  "p50": 1.73,
+  "p95": 2.682,
+  "n": 33445,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 33445\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.794 ms\ninitial connection time = 4.010 ms\ntps = 2229.966969 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 1
+ },
+ {
+  "clients": 4,
+  "tps": 2248.702675,
+  "p50": 1.724,
+  "p95": 2.66,
+  "n": 33726,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 33726\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.779 ms\ninitial connection time = 3.777 ms\ntps = 2248.702675 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 1
+ },
+ {
+  "clients": 16,
+  "tps": 2016.81605,
+  "p50": 6.247,
+  "p95": 20.078,
+  "n": 30309,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 30309\nnumber of failed transactions: 0 (0.000%)\nlatency average = 7.933 ms\ninitial connection time = 13.574 ms\ntps = 2016.816050 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 1
+ },
+ {
+  "clients": 16,
+  "tps": 3645.095131,
+  "p50": 3.134,
+  "p95": 11.741,
+  "n": 54735,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 54735\nnumber of failed transactions: 0 (0.000%)\nlatency average = 4.389 ms\ninitial connection time = 10.290 ms\ntps = 3645.095131 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 1
+ },
+ {
+  "clients": 64,
+  "tps": 1832.372797,
+  "p50": 29.85,
+  "p95": 87.064,
+  "n": 27558,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 27558\nnumber of failed transactions: 0 (0.000%)\nlatency average = 34.927 ms\ninitial connection time = 72.463 ms\ntps = 1832.372797 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 1
+ },
+ {
+  "clients": 64,
+  "tps": 3412.946525,
+  "p50": 13.086,
+  "p95": 53.645,
+  "n": 51182,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 51182\nnumber of failed transactions: 0 (0.000%)\nlatency average = 18.752 ms\ninitial connection time = 103.844 ms\ntps = 3412.946525 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 1
+ },
+ {
+  "clients": 128,
+  "tps": 1767.901488,
+  "p50": 63.569,
+  "p95": 163.994,
+  "n": 26637,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 128\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 26637\nnumber of failed transactions: 0 (0.000%)\nlatency average = 72.402 ms\ninitial connection time = 188.756 ms\ntps = 1767.901488 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 1
+ },
+ {
+  "clients": 128,
+  "tps": 3258.371458,
+  "p50": 33.346,
+  "p95": 92.29,
+  "n": 48656,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 128\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 48656\nnumber of failed transactions: 0 (0.000%)\nlatency average = 39.283 ms\ninitial connection time = 226.828 ms\ntps = 3258.371458 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 1
+ },
+ {
+  "clients": 256,
+  "tps": 1613.48426,
+  "p50": 133.92,
+  "p95": 364.757,
+  "n": 24625,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 256\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 24625\nnumber of failed transactions: 0 (0.000%)\nlatency average = 158.663 ms\ninitial connection time = 368.957 ms\ntps = 1613.484260 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 1
+ },
+ {
+  "clients": 256,
+  "tps": 3072.692673,
+  "p50": 71.799,
+  "p95": 193.879,
+  "n": 45891,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 256\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 45891\nnumber of failed transactions: 0 (0.000%)\nlatency average = 83.315 ms\ninitial connection time = 355.658 ms\ntps = 3072.692673 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 1
+ },
+ {
+  "clients": 1,
+  "tps": 925.79984,
+  "p50": 1.009,
+  "p95": 1.479,
+  "n": 13815,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 1\nnumber of threads: 1\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 13815\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.080 ms\ninitial connection time = 78.493 ms\ntps = 925.799840 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 2
+ },
+ {
+  "clients": 1,
+  "tps": 1006.337379,
+  "p50": 0.953,
+  "p95": 1.28,
+  "n": 15094,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 1\nnumber of threads: 1\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 15094\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.994 ms\ninitial connection time = 1.795 ms\ntps = 1006.337379 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 2
+ },
+ {
+  "clients": 2,
+  "tps": 2050.085978,
+  "p50": 0.924,
+  "p95": 1.251,
+  "n": 30745,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 30745\nnumber of failed transactions: 0 (0.000%)\nlatency average = 0.976 ms\ninitial connection time = 3.507 ms\ntps = 2050.085978 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 2
+ },
+ {
+  "clients": 2,
+  "tps": 1934.244874,
+  "p50": 0.959,
+  "p95": 1.42,
+  "n": 29014,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 2\nnumber of threads: 2\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 29014\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.034 ms\ninitial connection time = 2.161 ms\ntps = 1934.244874 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 2
+ },
+ {
+  "clients": 4,
+  "tps": 1781.267998,
+  "p50": 2.056,
+  "p95": 3.866,
+  "n": 26712,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 26712\nnumber of failed transactions: 0 (0.000%)\nlatency average = 2.246 ms\ninitial connection time = 5.907 ms\ntps = 1781.267998 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 2
+ },
+ {
+  "clients": 4,
+  "tps": 3670.228438,
+  "p50": 1.046,
+  "p95": 1.315,
+  "n": 55047,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 4\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 55047\nnumber of failed transactions: 0 (0.000%)\nlatency average = 1.090 ms\ninitial connection time = 2.827 ms\ntps = 3670.228438 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 2
+ },
+ {
+  "clients": 16,
+  "tps": 1902.065767,
+  "p50": 7.054,
+  "p95": 19.041,
+  "n": 28547,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 28547\nnumber of failed transactions: 0 (0.000%)\nlatency average = 8.412 ms\ninitial connection time = 17.040 ms\ntps = 1902.065767 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 2
+ },
+ {
+  "clients": 16,
+  "tps": 3565.605021,
+  "p50": 3.001,
+  "p95": 12.472,
+  "n": 53528,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 16\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 53528\nnumber of failed transactions: 0 (0.000%)\nlatency average = 4.487 ms\ninitial connection time = 12.815 ms\ntps = 3565.605021 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 2
+ },
+ {
+  "clients": 64,
+  "tps": 1857.151997,
+  "p50": 30.398,
+  "p95": 75.921,
+  "n": 27924,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 27924\nnumber of failed transactions: 0 (0.000%)\nlatency average = 34.461 ms\ninitial connection time = 61.390 ms\ntps = 1857.151997 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 2
+ },
+ {
+  "clients": 64,
+  "tps": 3336.161836,
+  "p50": 15.194,
+  "p95": 47.548,
+  "n": 49719,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 64\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 49719\nnumber of failed transactions: 0 (0.000%)\nlatency average = 19.184 ms\ninitial connection time = 171.415 ms\ntps = 3336.161836 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 2
+ },
+ {
+  "clients": 128,
+  "tps": 1780.217126,
+  "p50": 62.204,
+  "p95": 163.997,
+  "n": 26857,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 128\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 26857\nnumber of failed transactions: 0 (0.000%)\nlatency average = 71.901 ms\ninitial connection time = 195.778 ms\ntps = 1780.217126 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 2
+ },
+ {
+  "clients": 128,
+  "tps": 3237.253465,
+  "p50": 31.25,
+  "p95": 103.268,
+  "n": 48540,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 128\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 48540\nnumber of failed transactions: 0 (0.000%)\nlatency average = 39.540 ms\ninitial connection time = 218.942 ms\ntps = 3237.253465 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 2
+ },
+ {
+  "clients": 256,
+  "tps": 1596.365328,
+  "p50": 132.387,
+  "p95": 376.138,
+  "n": 24268,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 256\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 24268\nnumber of failed transactions: 0 (0.000%)\nlatency average = 160.364 ms\ninitial connection time = 364.132 ms\ntps = 1596.365328 (without initial connection time)\n",
+  "setup": "одна база",
+  "rep": 2
+ },
+ {
+  "clients": 256,
+  "tps": 2998.160602,
+  "p50": 65.484,
+  "p95": 220.34,
+  "n": 44904,
+  "raw": "pgbench (17.10 (Debian 17.10-1.pgdg13+1))\ntransaction type: /lab/feed.sql\nscaling factor: 1\nquery mode: prepared\nnumber of clients: 256\nnumber of threads: 8\nmaximum number of tries: 1\nduration: 15 s\nnumber of transactions actually processed: 44904\nnumber of failed transactions: 0 (0.000%)\nlatency average = 85.386 ms\ninitial connection time = 321.448 ms\ntps = 2998.160602 (without initial connection time)\n",
+  "setup": "база и копия",
+  "rep": 2
+ }
+]

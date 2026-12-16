@@ -1,0 +1,22 @@
+[
+ {
+  "what": "пост от автора, которого нет",
+  "sql": "insert into posts(author_id, caption) values (999999999, 'Привет')",
+  "result": "ForeignKeyViolation: insert or update on table \"posts\" violates foreign key constraint \"posts_author_id_fkey\""
+ },
+ {
+  "what": "первый лайк",
+  "sql": "insert into likes values (1, 1)",
+  "result": "принято"
+ },
+ {
+  "what": "второй лайк того же человека",
+  "sql": "insert into likes values (1, 1)",
+  "result": "UniqueViolation: duplicate key value violates unique constraint \"likes_pkey\""
+ },
+ {
+  "what": "удалить автора, у которого есть посты",
+  "sql": "delete from accounts where id = (select author_id from posts where id = 1)",
+  "result": "ForeignKeyViolation: update or delete on table \"accounts\" violates foreign key constraint \"posts_author_id_fkey\" on table \"posts\""
+ }
+]

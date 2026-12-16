@@ -1,0 +1,35 @@
+name: aquarium-lab-db
+x-pg: &pg
+  image: postgres:17
+  mem_limit: 2560m
+  shm_size: 512m
+  networks: [lab]
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -U postgres -d lab"]
+    interval: 2s
+    retries: 120
+services:
+  primary:
+    <<: *pg
+    cpuset: "0,2"
+    environment: {POSTGRES_HOST_AUTH_METHOD: trust, POSTGRES_DB: lab}
+    command: postgres -c shared_buffers=1GB -c max_wal_size=8GB -c max_connections=300 -c wal_keep_size=1GB -c track_io_timing=on
+    volumes: [primary:/var/lib/postgresql/data, ./init.sh:/docker-entrypoint-initdb.d/init.sh:ro]
+  replica:
+    <<: *pg
+    cpuset: "4,6"
+    user: postgres
+    entrypoint: ["bash", "/replica.sh"]
+    volumes: [replica:/var/lib/postgresql/data, ./replica.sh:/replica.sh:ro]
+    depends_on: {primary: {condition: service_healthy}}
+  runner:
+    build: .
+    cpuset: "16-31"
+    networks: [lab]
+    command: sleep infinity
+    volumes: [.:/lab]
+networks:
+  lab: {internal: true}
+volumes:
+  primary:
+  replica:
