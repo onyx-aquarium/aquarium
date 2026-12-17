@@ -71,6 +71,41 @@ class AquariumTest {
         return output.toByteArray();
     }
 
+    @Test void validatesPublicationBeforeDecodingImage() throws Exception {
+        for (String caption : List.of(" ", "x".repeat(281))) {
+            api.perform(multipart("/api/posts")
+                    .file("file", new byte[]{1}).param("caption", caption).param("topics", "коты")
+                    .session(session).header("X-CSRF-TOKEN", csrf))
+                    .andExpect(status().isBadRequest())
+                    .andExpect(content().contentTypeCompatibleWith("application/problem+json"))
+                    .andExpect(jsonPath("$.status").value(400));
+        }
+        api.perform(multipart("/api/posts").param("caption", "Кот").param("topics", "коты")
+                .session(session).header("X-CSRF-TOKEN", csrf))
+                .andExpect(status().isBadRequest());
+        assertEquals(0, db.sql("select count(*) from posts").query(Integer.class).single());
+    }
+
+    @Test void acceptsTwoTopicsAndNormalizesMetadata() throws Exception {
+        var post = body(api.perform(multipart("/api/posts").file("file", image())
+                .param("caption", " Кот ").param("topics", "коты", "город")
+                .param("source", " автор ").param("license", " CC0 ")
+                .session(session).header("X-CSRF-TOKEN", csrf))
+                .andExpect(status().isCreated()).andReturn());
+        assertEquals("Кот", post.get("caption").asString());
+        assertEquals("город", post.get("topics").get(1).asString());
+        assertEquals("автор", post.get("source").asString());
+        assertEquals("CC0", post.get("license").asString());
+    }
+
+    @Test void supportsMediaRangesAndMissingFiles() throws Exception {
+        var post = body(upload(image()).andExpect(status().isCreated()).andReturn());
+        api.perform(get("/api/media/" + post.get("photo").asString()).session(session).header("Range", "bytes=0-1"))
+                .andExpect(status().isPartialContent())
+                .andExpect(content().bytes(new byte[]{(byte) 0xff, (byte) 0xd8}));
+        api.perform(get("/api/media/" + UUID.randomUUID()).session(session)).andExpect(status().isNotFound());
+    }
+
     @Test void accessAndLogout() throws Exception {
         var post = body(upload(image()).andExpect(status().isCreated()).andReturn());
         api.perform(get("/api/feed")).andExpect(status().isUnauthorized());

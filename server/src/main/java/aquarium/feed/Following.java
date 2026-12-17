@@ -1,12 +1,10 @@
 package aquarium.feed;
 
 import aquarium.post.PostService;
-import org.springframework.stereotype.Component;
 
-@Component("following")
-class Following implements FeedStrategy {
+public final class Following implements FeedStrategy {
     private final PostService posts;
-    Following(PostService posts) { this.posts = posts; }
+    public Following(PostService posts) { this.posts = posts; }
 
     public Page page(String viewer, String cursor, int limit) {
         var from = Cursor.parse(cursor);

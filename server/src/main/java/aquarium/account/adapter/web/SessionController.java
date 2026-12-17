@@ -1,4 +1,4 @@
-package aquarium.account;
+package aquarium.account.adapter.web;
 
 import java.security.Principal;
 import org.springframework.security.web.csrf.CsrfToken;

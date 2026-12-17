@@ -1,4 +1,4 @@
-package aquarium.account;
+package aquarium.account.adapter.web;
 
 import jakarta.servlet.*;
 import jakarta.servlet.http.*;

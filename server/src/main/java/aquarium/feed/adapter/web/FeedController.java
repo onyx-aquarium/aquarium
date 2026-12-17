@@ -1,5 +1,6 @@
-package aquarium.feed;
+package aquarium.feed.adapter.web;
 
+import aquarium.feed.FeedStrategy;
 import java.security.Principal;
 import java.util.Map;
 import org.springframework.http.HttpStatus;

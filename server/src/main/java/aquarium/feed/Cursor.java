@@ -1,11 +1,9 @@
 package aquarium.feed;
 
-import aquarium.post.PostService.Post;
+import aquarium.post.Post;
 import java.nio.charset.StandardCharsets;
 import java.time.*;
 import java.util.*;
-import org.springframework.http.HttpStatus;
-import org.springframework.web.server.ResponseStatusException;
 
 /** Место в ленте: последний показанный пост. Клиент передаёт его обратно без изменений. */
 record Cursor(Instant before, long id) {
@@ -20,7 +18,7 @@ record Cursor(Instant before, long id) {
                 throw new IllegalArgumentException();
             return new Cursor(before, id);
         } catch (IllegalArgumentException | DateTimeException e) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, null, e);
+            throw new InvalidCursor(e);
         }
     }
 

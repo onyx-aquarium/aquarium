@@ -1,6 +1,6 @@
 package aquarium.feed;
 
-import aquarium.post.PostService.Post;
+import aquarium.post.Post;
 import java.util.List;
 
 public interface FeedStrategy {

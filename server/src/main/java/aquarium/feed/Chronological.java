@@ -1,12 +1,10 @@
 package aquarium.feed;
 
 import aquarium.post.PostService;
-import org.springframework.stereotype.Component;
 
-@Component("all")
-class Chronological implements FeedStrategy {
+public final class Chronological implements FeedStrategy {
     private final PostService posts;
-    Chronological(PostService posts) { this.posts = posts; }
+    public Chronological(PostService posts) { this.posts = posts; }
 
     public Page page(String viewer, String cursor, int limit) {
         var from = Cursor.parse(cursor);

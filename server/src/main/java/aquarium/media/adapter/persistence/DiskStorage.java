@@ -1,10 +1,11 @@
-package aquarium.media;
+package aquarium.media.adapter.persistence;
 
+import aquarium.media.MediaStorage;
 import java.io.IOException;
 import java.nio.file.*;
 import java.util.UUID;
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.core.io.*;
+import java.util.Optional;
 import org.springframework.stereotype.Component;
 
 @Component
@@ -21,7 +22,14 @@ class DiskStorage implements MediaStorage {
         Files.write(file(id), bytes, StandardOpenOption.CREATE_NEW);
     }
 
-    public Resource read(UUID id) { return new FileSystemResource(file(id)); }
+    public Optional<Content> read(UUID id) throws IOException {
+        var path = file(id);
+        try {
+            return Optional.of(new Content(Files.size(path), () -> Files.newInputStream(path)));
+        } catch (NoSuchFileException missing) {
+            return Optional.empty();
+        }
+    }
 
     public void delete(UUID id) throws IOException { Files.deleteIfExists(file(id)); }
 }

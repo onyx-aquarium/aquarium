@@ -9,24 +9,21 @@ import java.util.UUID;
 import java.util.concurrent.Semaphore;
 import javax.imageio.ImageIO;
 import javax.imageio.stream.MemoryCacheImageInputStream;
-import org.springframework.http.HttpStatus;
-import org.springframework.stereotype.Service;
-import org.springframework.web.multipart.MultipartFile;
-import org.springframework.web.server.ResponseStatusException;
 
-@Service
 public class MediaService {
     public record Images(UUID photo, UUID thumbnail) {}
+    public record Upload(long size, InputStream content) {}
     private final MediaStorage storage;
     private final Semaphore slots = new Semaphore(2);
 
-    MediaService(MediaStorage storage) { this.storage = storage; }
+    public MediaService(MediaStorage storage) { this.storage = storage; }
 
-    public Images save(MultipartFile upload) throws IOException {
-        if (upload.isEmpty() || upload.getSize() > 12L * 1024 * 1024) throw invalid();
-        if (!slots.tryAcquire()) throw new ResponseStatusException(HttpStatus.SERVICE_UNAVAILABLE);
+    public Images save(Upload upload) throws IOException {
+        if (upload.size() <= 0 || upload.size() > 12L * 1024 * 1024) throw new UnsupportedImage();
+        if (!slots.tryAcquire()) throw new MediaBusy();
         try {
-            var bytes = upload.getBytes();
+            var bytes = upload.content().readNBytes((int) upload.size() + 1);
+            if (bytes.length != upload.size()) throw new UnsupportedImage();
             var image = decode(bytes);
             int orientation = orientation(bytes);
             var photo = encode(image, orientation, 1920);
@@ -50,21 +47,17 @@ public class MediaService {
         storage.delete(images.thumbnail());
     }
 
-    private static ResponseStatusException invalid() {
-        return new ResponseStatusException(HttpStatus.UNSUPPORTED_MEDIA_TYPE);
-    }
-
     private static BufferedImage decode(byte[] bytes) {
         try (var input = new MemoryCacheImageInputStream(new ByteArrayInputStream(bytes))) {
             var readers = ImageIO.getImageReaders(input);
-            if (!readers.hasNext()) throw invalid();
+            if (!readers.hasNext()) throw new UnsupportedImage();
             var reader = readers.next();
             try {
-                if (!reader.getFormatName().matches("(?i)jpeg|png")) throw invalid();
+                if (!reader.getFormatName().matches("(?i)jpeg|png")) throw new UnsupportedImage();
                 reader.setInput(input, true, true);
                 int w = reader.getWidth(0), h = reader.getHeight(0);
                 if (w <= 0 || h <= 0 || (long) w * h > 50_000_000L || Math.max(w,h) > 16000)
-                    throw invalid();
+                    throw new UnsupportedImage();
                 int step = Math.max(1, Math.max(w,h) / 1920);
                 var params = reader.getDefaultReadParam();
                 params.setSourceSubsampling(step, step, 0, 0);
@@ -73,7 +66,7 @@ public class MediaService {
                 reader.dispose();
             }
         } catch (IOException | IllegalArgumentException e) {
-            throw new ResponseStatusException(HttpStatus.UNSUPPORTED_MEDIA_TYPE, null, e);
+            throw new UnsupportedImage(e);
         }
     }
 
@@ -84,7 +77,7 @@ public class MediaService {
             Integer value = dir == null ? null : dir.getInteger(ExifIFD0Directory.TAG_ORIENTATION);
             return value == null ? 1 : value;
         } catch (ImageProcessingException | IOException e) {
-            throw new ResponseStatusException(HttpStatus.UNSUPPORTED_MEDIA_TYPE, null, e);
+            throw new UnsupportedImage(e);
         }
     }
 
