@@ -130,11 +130,12 @@ class AquariumTest {
 
     @Test void failuresAreUniformAndLimited() throws Exception {
         accounts.create("limited", false);
-        for (int i = 0; i < 10; i++) {
+        // An unknown name answers like a wrong password; after five mistakes the next guess waits.
+        for (int i = 0; i < 7; i++) {
             api.perform(post("/api/login").servletPath("/api/login").session(session)
                     .param("username", i == 0 ? "unknown" : "limited").param("password","wrong")
                     .header("X-CSRF-TOKEN",csrf))
-                    .andExpect(status().is(i == 9 ? 429 : 401))
+                    .andExpect(status().is(i == 6 ? 429 : 401))
                     .andExpect(content().string(""));
         }
     }

@@ -106,7 +106,10 @@ class Aquarium {
       this.clear();
       throw new Error('Сессия истекла. Войдите снова.');
     }
-    if (res.status === 429) throw new Error('Много попыток. Попробуйте через минуту.');
+    if (res.status === 429) {
+      const s = Number(res.headers.get('Retry-After')) || 60;
+      throw new Error(s < 60 ? `Много попыток. Подождите ${s} с.` : `Много попыток. Подождите ${Math.ceil(s / 60)} мин.`);
+    }
     if (res.status === 413) throw new Error('Фото больше 12 МБ');
     if (res.status === 415) throw new Error('Нужен JPEG или PNG до 50 Мп и 16 000 пикселей по стороне.');
     if (res.status === 400) throw new Error('Проверьте подпись и темы.');
